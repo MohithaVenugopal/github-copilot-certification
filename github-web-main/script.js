@@ -4,9 +4,9 @@
 */
 const credential = {
   name: "Mohitha Venugopal",
-  issuedDate: "14 December 2026",
-  earnedDate: "14 December 2026",
-  expiresDate: "15 December 2028",
+  issuedDate: "12 December 2026",
+  earnedDate: "12 December 2026",
+  expiresDate: "13 December 2028",
   credentialId: "15F4926455E9697F",
   certificationNumber: "58523F-6F519A"
 };
